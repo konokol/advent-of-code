@@ -26,6 +26,28 @@ class Day11Test {
     }
 
     @Test
+    fun testDifferentPathsByPoints() {
+        val day11 = Day11()
+        val graph = mapOf(
+            "svr" to listOf("aaa", "bbb"),
+            "aaa" to listOf("fft"),
+            "fft" to listOf("ccc"),
+            "bbb" to listOf("tty"),
+            "tty" to listOf("ccc"),
+            "ccc" to listOf("ddd", "eee"),
+            "ddd" to listOf("hub"),
+            "hub" to listOf("fff"),
+            "eee" to listOf("dac"),
+            "dac" to listOf("fff"),
+            "fff" to listOf("ggg", "hhh"),
+            "ggg" to listOf("out"),
+            "hhh" to listOf("out")
+        )
+        val paths = day11.differentPathsByPoints(graph)
+        assertEquals(2, paths)
+    }
+
+    @Test
     fun testDay11Part1Example() {
         val day11 = Day11()
         val input = """
@@ -44,5 +66,29 @@ class Day11Test {
         val result = day11.solvePart1(input)
         println("PART 1: $result")
         assertTrue(result.contains("5"))
+    }
+
+    @Test
+    fun testDay11Part2Example() {
+        val day11 = Day11()
+        val input = """
+            svr: aaa bbb
+            aaa: fft
+            fft: ccc
+            bbb: tty
+            tty: ccc
+            ccc: ddd eee
+            ddd: hub
+            hub: fff
+            eee: dac
+            dac: fff
+            fff: ggg hhh
+            ggg: out
+            hhh: out
+        """.trimIndent()
+
+        val result = day11.solvePart2(input)
+        println("PART 2: $result")
+        assertTrue(result.contains("2"))
     }
 }
