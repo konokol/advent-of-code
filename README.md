@@ -5,8 +5,9 @@
 
 [![Language: Kotlin](https://img.shields.io/badge/Language-Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)](https://kotlinlang.org) 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg?style=flat-square)](LICENSE) 
-[![GitHub stars](https://img.shields.io/github/stars/konokol/adventofcode?style=flat-square)](https://github.com/YOUR_GITHUB_USERNAME/adventofcode/stargazers) 
-[![GitHub last commit](https://img.shields.io/github/last-commit/konokol/adventofcode?style=flat-square)](https://github.com/konokol/adventofcode) 
+[![GitHub stars](https://img.shields.io/github/stars/konokol/advent-of-code?style=flat-square)](https://github.com/konokol/advent-of-code/stargazers) 
+[![GitHub last commit](https://img.shields.io/github/last-commit/konokol/advent-of-code?style=flat-square)](https://github.com/konokol/advent-of-code)
+[![Tests](https://img.shields.io/github/actions/workflow/status/konokol/advent-of-code/ci.yml)](https://github.com/konokol/advent-of-code)
 
 A Kotlin runner for [Advent of Code](https://adventofcode.com/) puzzles with an interactive terminal CLI, automatic input downloader, local caching, and automatic solution discovery.
 
@@ -82,6 +83,7 @@ session=your_session_cookie_here; aws-waf-token=...
 ```bash
 ./gradlew test
 ```
+
 ---
 
 ## 📄 License
