@@ -1,5 +1,6 @@
 package com.pancoku.adventofcode.client
 
+import com.pancoku.adventofcode.utils.red
 import okhttp3.OkHttpClient
 import okhttp3.Request
 import java.io.IOException
@@ -21,6 +22,7 @@ class AocInputFetcher(
         if (cacheManager.hasCache(targetYear, day)) {
             return cacheManager.readCache(targetYear, day)
         }
+        println("Cache miss. Fetching from network...")
 
         val downloadedInput = fetchFromNetwork(day, targetYear)
         cacheManager.saveCache(targetYear, day, downloadedInput)
@@ -53,6 +55,7 @@ class AocInputFetcher(
         val response = try {
             httpClient.newCall(request).execute()
         } catch (e: IOException) {
+            println("Network IOException: ${e.message}".red())
             throw IOException("Network error while downloading input for year $targetYear day $day: ${e.message}", e)
         }
 

@@ -10,12 +10,11 @@ import com.pancoku.adventofcode.utils.green
 @AOC(year = 2026, day = 1)
 class Day01 : AbsDaySolver() {
 
-    override fun solvePart1(input: String): String {
+    override fun solvePart1(input: String): Int {
         val list = input.lines()
             .filter { it.isNotBlank() }
             .map { it.toInt() }
-        val product = mostCommonIds(list).toString().green()
-        return "Processed ${list.size} lines for Part 1. Answer is $product"
+        return mostCommonIds(list)
     }
 
     internal fun mostCommonIds(list: List<Int>): Int {
@@ -28,12 +27,11 @@ class Day01 : AbsDaySolver() {
             .reduce { acc, entry -> acc * entry }
     }
 
-    override fun solvePart2(input: String): String {
+    override fun solvePart2(input: String): Int {
         val list = input.lines()
             .filter { it.isNotBlank() }
             .map { it.toInt() }
-        val product = leastCommonIds(list).toString().green()
-        return "Processed ${list.size} lines for Part 2. Answer is $product"
+        return leastCommonIds(list)
     }
 
     internal fun leastCommonIds(list: List<Int>): Int {

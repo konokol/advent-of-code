@@ -59,14 +59,16 @@ class AocClient(
                         val time1 = measureTimeMillis {
                             res1 = solver.solvePart1(input)
                         }
-                        println("Year $targetYear Day $day Part 1: $res1 (took ${time1}ms)")
+                        println("Year $targetYear Day $day Part 1: ")
+                        println("\tAnswer is ${res1.toString().green()} (took ${time1.toString().green()}ms)")
                     }
                     if (command.part == null || command.part == 2) {
                         var res2: Any?
                         val time2 = measureTimeMillis {
                             res2 = solver.solvePart2(input)
                         }
-                        println("Year $targetYear Day $day Part 2: $res2 (took ${time2}ms)")
+                        println("Year $targetYear Day $day Part 2:")
+                        println("\tAnswer is ${res2.toString().green()} (took ${time2.toString().green()}ms)")
                     }
                 } catch (e: Exception) {
                     println("Error solving Year $targetYear Day $day: ${e.message}")
