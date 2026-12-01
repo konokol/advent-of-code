@@ -30,11 +30,26 @@ A Kotlin runner for [Advent of Code](https://adventofcode.com/) puzzles with an 
 
 ## 🚀 Getting Started
 
-### 1. Configure Credentials
-Create a `session.txt` file in the root project folder containing your Advent of Code session cookie:
+### 1. Configure Input Data
+
+You can provide puzzle inputs in two ways:
+
+#### Option A: Manual Input Placement (Recommended 🌟)
+Since session cookies and AWS WAF tokens can expire quickly, you can save puzzle inputs directly to local cache without any authentication issues:
+1. Open `https://adventofcode.com/<year>/day/<day>/input` in your web browser.
+2. Save/paste the raw input text to the root project folder:
+   ```text
+   .inputs/<year>/day<XX>.txt
+   ```
+   *(e.g., `.inputs/2026/day01.txt` or `.inputs/2025/day02.txt`)*
+
+Once cached locally, inputs are stored permanently and loaded instantly without making network requests or encountering cookie expiration.
+
+#### Option B: Automated Network Fetching
+Create a `session.txt` file in the root project folder containing your full Advent of Code cookie header copied from browser DevTools (Network tab $\rightarrow$ Request Headers $\rightarrow$ Cookie):
 
 ```text
-session=your_session_cookie_here
+session=your_session_cookie_here; aws-waf-token=...
 ```
 
 *(Note: `session.txt` and `.inputs/` are excluded in `.gitignore` to keep credentials and inputs private).*
@@ -67,7 +82,6 @@ session=your_session_cookie_here
 ```bash
 ./gradlew test
 ```
-
 ---
 
 ## 📄 License
