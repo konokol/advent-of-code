@@ -28,8 +28,22 @@ class Day01 : AbsDaySolver() {
             .reduce { acc, entry -> acc * entry }
     }
 
-    override fun solvePart2(input: String): Any {
-        val lines = input.lines().filter { it.isNotBlank() }
-        return "Processed ${lines.size} lines for Part 2"
+    override fun solvePart2(input: String): String {
+        val list = input.lines()
+            .filter { it.isNotBlank() }
+            .mapNotNull { it.toIntOrNull() };
+        val product = leastCommonIds(list).toString().green()
+
+        return "Processed ${input.lines().size} lines for Part 2. Answer is $product"
+    }
+
+    internal fun leastCommonIds(list: List<Int>): Int {
+        return list.groupingBy { it }
+            .eachCount()
+            .entries
+            .sortedBy { it.value }
+            .take(3)
+            .map { it.key }
+            .reduce { acc, entry -> acc * entry }
     }
 }
