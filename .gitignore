@@ -3,6 +3,8 @@
 !**/src/**/build/
 gradle/gradle-daemon-jvm.properties
 .idea/
+local.properties
+.ai/
 
 # Ignore Gradle GUI config
 gradle-app.setting
