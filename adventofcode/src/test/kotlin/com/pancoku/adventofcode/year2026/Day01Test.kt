@@ -15,7 +15,6 @@ import kotlin.test.assertEquals
  */
 class Day01Test {
 
-
     private val day01 = Day01()
 
     private val sampleInput = """
@@ -44,7 +43,7 @@ class Day01Test {
 
     @Test
     fun testDay01Part1() {
-        assertContains("186276", day01.solvePart1(sampleInput))
+        assertContains(day01.solvePart1(sampleInput), "186276")
     }
 
     @Test
@@ -55,7 +54,7 @@ class Day01Test {
 
     @Test
     fun testDay01Part2() {
-        assertContains("193050", day01.solvePart2(sampleInput))
+        assertContains(day01.solvePart2(sampleInput), "193050")
     }
 
     @Test
