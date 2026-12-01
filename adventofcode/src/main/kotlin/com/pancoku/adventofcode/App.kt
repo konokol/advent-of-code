@@ -5,7 +5,7 @@ import com.pancoku.adventofcode.client.AocInputFetcher
 import com.pancoku.adventofcode.command.AocCommand
 
 fun main(args: Array<String>) {
-    val client = AocClient(AocInputFetcher(2025))
+    val client = AocClient(AocInputFetcher(2026))
 
     println("\n")
     println("=========================================")
