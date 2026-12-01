@@ -54,7 +54,7 @@ session=your_session_cookie_here
 | Command | Description | Example |
 | :--- | :--- | :--- |
 | `year` | Displays the currently active year | `year` |
-| `year <YYYY>` | Changes the active year | `year 2025` |
+| `year <YYYY>` | Changes the active year | `year 2026` |
 | `input <day>` | Fetches or loads cached input for specified day | `input 1` |
 | `solve <day> [part]` | Solves the problem for day (Part 1, Part 2, or both) | `solve 1 2` |
 | `help` | Displays the help menu | `help` |
