@@ -19,16 +19,17 @@ import com.pancoku.adventofcode.utils.green
 @AOC(year = 2026, day = 2)
 class Day02 : AbsDaySolver() {
 
+    private val colors = "roygbv"
+
     override fun solvePart1(input: String): Int {
-        return totalDistance(input)
+        return totalDistance(input.trim())
     }
 
     internal fun totalDistance(input: String): Int {
-        val colors = "roygbv"
         var curr = 0
         var totalDistance = 0
 
-        for (ch in input.trim()) {
+        for (ch in input) {
             val target = colors.indexOf(ch)
             if (target == -1) continue
             val step = Math.floorMod(target - curr - 1, 6) + 1
@@ -38,9 +39,45 @@ class Day02 : AbsDaySolver() {
         return totalDistance
     }
 
-    override fun solvePart2(input: String): String {
-        val lines = input.lines().filter { it.isNotBlank() }
-        val ans = "Not implemented".green()
-        return "\nProcessed ${lines.size} lines for Part 2. Answer is $ans"
+    override fun solvePart2(input: String): Int {
+        return distanceOfRearrangedProgram(input.trim())
+    }
+
+    internal fun distanceOfRearrangedProgram(input: String): Int {
+        val remaining = IntArray(6)
+        var totalSteps = 0
+
+        for (ch in input) {
+            val idx = colors.indexOf(ch)
+            if (idx != -1) {
+                remaining[idx]++
+                totalSteps++
+            }
+        }
+
+        var curr = 0
+        var totalDistance = 0
+
+        // greedy
+        repeat(totalSteps) {
+            var bestTarget = -1
+            var maxStep = 0
+
+            for (target in 0 until 6) {
+                if (remaining[target] > 0) {
+                    val step = Math.floorMod(target - curr - 1, 6) + 1
+                    if (step > maxStep) {
+                        maxStep = step
+                        bestTarget = target
+                    }
+                }
+            }
+
+            totalDistance += maxStep
+            curr = bestTarget
+            remaining[bestTarget]--
+        }
+
+        return totalDistance
     }
 }

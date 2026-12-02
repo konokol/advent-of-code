@@ -18,11 +18,10 @@ class Day02Test {
     @Test
     fun testDay02Part2() {
         val day02 = Day02()
-        val input = """
-            // Add example input here
-        """.trimIndent()
 
-        val result = day02.solvePart2(input)
-        assertTrue(result.isNotEmpty())
+        assertEquals(32, day02.distanceOfRearrangedProgram("rybryb"))
+        assertEquals(33, day02.distanceOfRearrangedProgram("vrvbvg"))
+        assertEquals(55, day02.distanceOfRearrangedProgram("groovyyoyo"))
+        assertEquals(103, day02.distanceOfRearrangedProgram("roygbvroygbvroygbv"))
     }
 }
