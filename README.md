@@ -15,8 +15,8 @@ A Kotlin runner for [Advent of Code](https://adventofcode.com/) puzzles with an 
 
 | Day | Puzzle | Part 1 | Part 2 | Solution | Runtime |
 | :---: | :--- | :---: | :---: | :--- | :---: |
-| 01 | [Dusty Shed](https://adventofcode.com/day/1) | ⭐ | ⭐ | [Day01.kt](src/main/kotlin/...) | `~5ms` |
-| 02 | *Unlocks Dec 2* | ⏳ | ⏳ | - | - |
+| 01 | [Dusty Shed](https://adventofcode.com/day/1) | ⭐ | ⭐ | [Day01.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day01.kt) | `~5ms` |
+| 02 | [Fulminating Farmland](https://adventofcode.com/day/2) | ⭐ | ⭐ | [Day02.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day02.kt) | `~1ms` |
 
 ---
 
