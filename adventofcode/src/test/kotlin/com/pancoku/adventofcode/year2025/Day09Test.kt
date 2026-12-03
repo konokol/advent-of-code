@@ -1,5 +1,6 @@
 package com.pancoku.adventofcode.year2025
 
+import com.pancoku.adventofcode.utils.Point
 import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertTrue
@@ -29,9 +30,9 @@ class Day09Test {
     @Test
     fun testMaxArea() {
         val points = listOf(
-            Day09.Point(7, 1),
-            Day09.Point(11, 1),
-            Day09.Point(11, 7)
+            Point(7, 1),
+            Point(11, 1),
+            Point(11, 7)
         )
         val area = day09.maxArea(points)
         assertEquals(15L, area)
@@ -40,14 +41,14 @@ class Day09Test {
     @Test
     fun testMaxArea2() {
         val points = listOf(
-            Day09.Point(7, 1),
-            Day09.Point(11, 1),
-            Day09.Point(11, 7),
-            Day09.Point(9, 7),
-            Day09.Point(9, 5),
-            Day09.Point(2, 5),
-            Day09.Point(2, 3),
-            Day09.Point(7, 3)
+            Point(7, 1),
+            Point(11, 1),
+            Point(11, 7),
+            Point(9, 7),
+            Point(9, 5),
+            Point(2, 5),
+            Point(2, 3),
+            Point(7, 3)
         )
         val area2 = day09.maxArea2(points)
         assertEquals(24L, area2)

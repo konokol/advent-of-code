@@ -4,6 +4,7 @@ import com.google.auto.service.AutoService
 import com.pancoku.adventofcode.solver.AOC
 import com.pancoku.adventofcode.solver.AbsDaySolver
 import com.pancoku.adventofcode.solver.DaySolver
+import com.pancoku.adventofcode.utils.Point3D
 
 /**
  * Copyright ©2026 [Pancoku]. All rights reserved.
@@ -17,8 +18,6 @@ import com.pancoku.adventofcode.solver.DaySolver
 @AutoService(DaySolver::class)
 @AOC(year = 2025, day = 8)
 class Day08 : AbsDaySolver() {
-
-    private data class Point(val x: Long, val y: Long, val z: Long)
 
     private data class Edge(val u: Int, val v: Int, val distance: Long)
 
@@ -60,13 +59,13 @@ class Day08 : AbsDaySolver() {
             .filter { it.isNotBlank() }
             .map {
                 val (x, y, z) = it.split(',').map { n -> n.trim().toLong() }
-                Point(x, y, z)
+                Point3D(x, y, z)
             }
         val answer = solve1(points)
         return "\nProcessed ${points.size} lines. The answer is $answer."
     }
 
-    private fun solve1(points: List<Point>) : Long {
+    private fun solve1(points: List<Point3D>) : Long {
         val edges = mutableListOf<Edge>()
         for (i in points.indices) {
             for (j in i + 1 until points.size) {
@@ -98,13 +97,13 @@ class Day08 : AbsDaySolver() {
             .filter { it.isNotBlank() }
             .map {
                 val (x, y, z) = it.split(',').map { n -> n.trim().toLong() }
-                Point(x, y, z)
+                Point3D(x, y, z)
             }
         val answer = solve2(points)
         return "\nProcessed ${points.size} lines. The answer is $answer."
     }
 
-    private fun solve2(points: List<Point>) : Long {
+    private fun solve2(points: List<Point3D>) : Long {
         val edges = mutableListOf<Edge>()
         for (i in points.indices) {
             for (j in i + 1 until points.size) {

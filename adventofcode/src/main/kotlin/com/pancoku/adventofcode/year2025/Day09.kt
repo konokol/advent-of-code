@@ -4,6 +4,7 @@ import com.google.auto.service.AutoService
 import com.pancoku.adventofcode.solver.AOC
 import com.pancoku.adventofcode.solver.AbsDaySolver
 import com.pancoku.adventofcode.solver.DaySolver
+import com.pancoku.adventofcode.utils.Point
 import com.pancoku.adventofcode.utils.green
 import kotlin.math.abs
 import kotlin.math.max
@@ -21,8 +22,6 @@ import kotlin.math.min
 @AutoService(DaySolver::class)
 @AOC(year = 2025, day = 9)
 class Day09 : AbsDaySolver() {
-
-    internal data class Point(val x: Long, val y: Long)
 
     override fun solvePart1(input: String): String {
         val points = input.trim()
