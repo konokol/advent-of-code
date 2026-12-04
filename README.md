@@ -18,7 +18,8 @@ A Kotlin runner for [Advent of Code](https://adventofcode.com/) puzzles with an 
 | 01 | [Dusty Shed](https://adventofcode.com/day/1) | ⭐ | ⭐ | [Day01.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day01.kt) | `~5ms` |
 | 02 | [Fulminating Farmland](https://adventofcode.com/day/2) | ⭐ | ⭐ | [Day02.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day02.kt) | `~1ms` |
 | 03 | [Foggy Forest](https://adventofcode.com/day/3) | ⭐ | ⭐ | [Day03.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day03.kt) | `~80ms` |
-| 04 | *Unlocks Dec 3* | ⏳ | ⏳ | - | - |
+| 04 | [Perilous Pier](https://adventofcode.com/day/4) | ⭐ | ⭐ | [Day04.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day04.kt) | `~30ms` |
+| 05 | *Unlocks Dec 3* | ⏳ | ⏳ | - | - |
 
 ---
 
