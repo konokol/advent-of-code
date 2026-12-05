@@ -19,7 +19,8 @@ A Kotlin runner for [Advent of Code](https://adventofcode.com/) puzzles with an 
 | 02 | [Fulminating Farmland](https://adventofcode.com/day/2) | ⭐ | ⭐ | [Day02.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day02.kt) | `~1ms` |
 | 03 | [Foggy Forest](https://adventofcode.com/day/3) | ⭐ | ⭐ | [Day03.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day03.kt) | `~80ms` |
 | 04 | [Perilous Pier](https://adventofcode.com/day/4) | ⭐ | ⭐ | [Day04.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day04.kt) | `~30ms` |
-| 05 | *Unlocks Dec 3* | ⏳ | ⏳ | - | - |
+| 05 | [Rhythmic Factory](https://adventofcode.com/day/5) | ⭐ | ⭐ | [Day05.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day05.kt) | `~30ms` |
+| 06 | *Unlocks Dec 3* | ⏳ | ⏳ | - | - |
 
 ---
 
