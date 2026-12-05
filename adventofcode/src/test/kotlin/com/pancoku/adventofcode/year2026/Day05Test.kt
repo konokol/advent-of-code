@@ -9,11 +9,13 @@ class Day05Test {
 
     @Test
     fun tesPart1() {
-       val day05 = Day05()
+        val day05 = Day05()
         assertEquals(4268, day05.solvePart1(sampleInput))
     }
 
     @Test
     fun testPart2() {
+        val day05 = Day05()
+        assertEquals(35332647, day05.solvePart2(sampleInput))
     }
 }
