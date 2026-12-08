@@ -21,8 +21,9 @@ A Kotlin runner for [Advent of Code](https://adventofcode.com/) puzzles with an 
 | 04 | [Perilous Pier](https://adventofcode.com/2026/day/4) | ⭐ | ⭐ | [Day04.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day04.kt) | `~30ms` |
 | 05 | [Rhythmic Factory](https://adventofcode.com/2026/day/5) | ⭐ | ⭐ | [Day05.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day05.kt) | `~30ms` |
 | 06 | [Obscured Airfield](https://adventofcode.com/2026/day/6) | ⭐ | ⭐ | [Day06.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day06.kt) | `~30ms` |
-| 07 | [Lava Flows](https://adventofcode.com/2026/day/7) | ⭐ | ⭐ | [Day07.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day07.kt) | `~100ms` |
-| 08 | *Unlocks Dec 8* | ⏳ | ⏳ | - | - |
+| 07 | [Lava Flows](https://adventofcode.com/2026/day/7) | ⭐ | ⭐ | [Day07.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day07.kt) | `~2ms` |
+| 08 | [Word Pass](https://adventofcode.com/2026/day/8) | ⭐ | ⭐ | [Day08.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day08.kt) | `~1ms` |
+| 09 | *Unlocks Dec 9* | ⏳ | ⏳ | - | - |
 
 ---
 
