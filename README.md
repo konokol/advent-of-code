@@ -23,7 +23,8 @@ A Kotlin runner for [Advent of Code](https://adventofcode.com/) puzzles with an 
 | 06 | [Obscured Airfield](https://adventofcode.com/2026/day/6) | ⭐ | ⭐ | [Day06.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day06.kt) | `~30ms` |
 | 07 | [Lava Flows](https://adventofcode.com/2026/day/7) | ⭐ | ⭐ | [Day07.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day07.kt) | `~2ms` |
 | 08 | [Word Pass](https://adventofcode.com/2026/day/8) | ⭐ | ⭐ | [Day08.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day08.kt) | `~1ms` |
-| 09 | *Unlocks Dec 9* | ⏳ | ⏳ | - | - |
+| 09 | [Peaceful Parlor](https://adventofcode.com/2026/day/9) | ⭐ | ⭐ | [Day09.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day09.kt) | `~50ms` |
+| 10 | *Unlocks Dec 10* | Calculate total print time for single giant closed loop | ⏳ | - | - |
 
 ---
 
