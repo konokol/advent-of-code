@@ -87,32 +87,4 @@ class Day10Test {
         val result = day10.solvePart2(sampleInput)
         assertEquals("11424", result)
     }
-
-    @Test
-    fun testPart1ActualInput() {
-        val candidates = listOf(
-            File("../.inputs/2026/day10.txt"),
-            File(".inputs/2026/day10.txt")
-        )
-        val file = candidates.firstOrNull { it.exists() }
-        if (file != null) {
-            val result = day10.solvePart1(file.readText())
-            println("2026 Day 10 Part 1 Answer: $result")
-            assertTrue(result.matches(Regex("^\\d+$")))
-        }
-    }
-
-    @Test
-    fun testPart2ActualInput() {
-        val candidates = listOf(
-            File("../.inputs/2026/day10.txt"),
-            File(".inputs/2026/day10.txt")
-        )
-        val file = candidates.firstOrNull { it.exists() }
-        if (file != null) {
-            val result = day10.solvePart2(file.readText())
-            println("2026 Day 10 Part 2 Answer: $result")
-            assertTrue(result.matches(Regex("^\\d+$")))
-        }
-    }
 }

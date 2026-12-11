@@ -25,7 +25,8 @@ A Kotlin runner for [Advent of Code](https://adventofcode.com/) puzzles with an 
 | 08 | [Word Pass](https://adventofcode.com/2026/day/8) | ⭐ | ⭐ | [Day08.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day08.kt) | `~1ms` |
 | 09 | [Peaceful Parlor](https://adventofcode.com/2026/day/9) | ⭐ | ⭐ | [Day09.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day09.kt) | `~50ms` |
 | 10 | [Icy Expanse](https://adventofcode.com/2026/day/10) | ⭐ | ⭐ | [Day10.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day10.kt) | `~1500ms` |
-| 11 | *Unlocks Dec 11* | ⏳ | ⏳ | - | - |
+| 11 | [Sprawling Warehouse](https://adventofcode.com/2026/day/11) | ⭐ | ⏳ | [Day11.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day11.kt) | `~100ms` |
+| 12 | *Unlocks Dec 12* | ⏳ | ⏳ | - | - |
 
 ---
 

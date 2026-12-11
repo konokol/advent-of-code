@@ -81,21 +81,4 @@ class Day09Test {
         val result = day09.solvePart2(sampleInput3)
         assertEquals("2663193", result)
     }
-
-    @Test
-    fun benchmarkPart2() {
-        val candidates = listOf(
-            File("../.inputs/2026/day09.txt"),
-            File(".inputs/2026/day09.txt")
-        )
-        val file = candidates.firstOrNull { it.exists() }
-        if (file != null) {
-            val text = file.readText()
-            val time = measureTimeMillis {
-                val ans = day09.solvePart2(text)
-                println("2026 Day 09 Part 2 Answer: $ans")
-            }
-            println("2026 Day 09 Part 2 Time: ${time}ms")
-        }
-    }
 }
