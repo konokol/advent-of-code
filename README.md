@@ -13,21 +13,20 @@ A Kotlin runner for [Advent of Code](https://adventofcode.com/) puzzles with an 
 
 ## 📅 2026 Progress & Benchmarks
 
-| Day | Puzzle | Part 1 | Part 2 | Solution | Runtime |
-| :---: | :--- | :---: | :---: | :--- | :---: |
-| 01 | [Dusty Shed](https://adventofcode.com/2026/day/1) | ⭐ | ⭐ | [Day01.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day01.kt) | `~5ms` |
-| 02 | [Fulminating Farmland](https://adventofcode.com/2026/day/2) | ⭐ | ⭐ | [Day02.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day02.kt) | `~1ms` |
-| 03 | [Foggy Forest](https://adventofcode.com/2026/day/3) | ⭐ | ⭐ | [Day03.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day03.kt) | `~80ms` |
-| 04 | [Perilous Pier](https://adventofcode.com/2026/day/4) | ⭐ | ⭐ | [Day04.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day04.kt) | `~30ms` |
-| 05 | [Rhythmic Factory](https://adventofcode.com/2026/day/5) | ⭐ | ⭐ | [Day05.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day05.kt) | `~30ms` |
-| 06 | [Obscured Airfield](https://adventofcode.com/2026/day/6) | ⭐ | ⭐ | [Day06.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day06.kt) | `~30ms` |
-| 07 | [Lava Flows](https://adventofcode.com/2026/day/7) | ⭐ | ⭐ | [Day07.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day07.kt) | `~2ms` |
-| 08 | [Word Pass](https://adventofcode.com/2026/day/8) | ⭐ | ⭐ | [Day08.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day08.kt) | `~1ms` |
-| 09 | [Peaceful Parlor](https://adventofcode.com/2026/day/9) | ⭐ | ⭐ | [Day09.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day09.kt) | `~50ms` |
-| 10 | [Icy Expanse](https://adventofcode.com/2026/day/10) | ⭐ | ⭐ | [Day10.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day10.kt) | `~1500ms` |
-| 11 | [Sprawling Warehouse](https://adventofcode.com/2026/day/11) | ⭐ | ⏳ | [Day11.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day11.kt) | `~100ms` |
-| 12 | *Unlocks Dec 12* | ⏳ | ⏳ | - | - |
-
+| Day | Puzzle                                                        | Part 1 | Part 2 | Solution                                                               |  Runtime  |
+|:---:|:--------------------------------------------------------------|:------:|:------:|:-----------------------------------------------------------------------|:---------:|
+| 01  | [Dusty Shed](https://adventofcode.com/2026/day/1)             |   ⭐   |   ⭐   | [Day01.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day01.kt) |  `~5ms`   |
+| 02  | [Fulminating Farmland](https://adventofcode.com/2026/day/2)   |   ⭐   |   ⭐   | [Day02.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day02.kt) |  `~1ms`   |
+| 03  | [Foggy Forest](https://adventofcode.com/2026/day/3)           |   ⭐   |   ⭐   | [Day03.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day03.kt) |  `~80ms`  |
+| 04  | [Perilous Pier](https://adventofcode.com/2026/day/4)          |   ⭐   |   ⭐   | [Day04.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day04.kt) |  `~30ms`  |
+| 05  | [Rhythmic Factory](https://adventofcode.com/2026/day/5)       |   ⭐   |   ⭐   | [Day05.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day05.kt) |  `~30ms`  |
+| 06  | [Obscured Airfield](https://adventofcode.com/2026/day/6)      |   ⭐   |   ⭐   | [Day06.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day06.kt) |  `~30ms`  |
+| 07  | [Lava Flows](https://adventofcode.com/2026/day/7)             |   ⭐   |   ⭐   | [Day07.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day07.kt) |  `~2ms`   |
+| 08  | [Word Pass](https://adventofcode.com/2026/day/8)              |   ⭐   |   ⭐   | [Day08.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day08.kt) |  `~1ms`   |
+| 09  | [Peaceful Parlor](https://adventofcode.com/2026/day/9)        |   ⭐   |   ⭐   | [Day09.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day09.kt) |  `~50ms`  |
+| 10  | [Icy Expanse](https://adventofcode.com/2026/day/10)           |   ⭐   |   ⭐   | [Day10.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day10.kt) | `~1500ms` |
+| 11  | [Sprawling Warehouse](https://adventofcode.com/2026/day/11)   |   ⭐   |   ⭐   | [Day11.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day11.kt) | `~100ms`  |
+| 12  | [Unfathomable Workshop](https://adventofcode.com/2026/day/12) |   ⭐   |   ⏳   | [Day12.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day12.kt) |  `~50ms`   |
 ---
 
 ## ✨ Features
@@ -77,14 +76,14 @@ session=your_session_cookie_here; aws-waf-token=...
 
 ## 🕹️ CLI Commands
 
-| Command | Description | Example |
-| :--- | :--- | :--- |
-| `year` | Displays the currently active year | `year` |
-| `year <YYYY>` | Changes the active year | `year 2026` |
-| `input <day>` | Fetches or loads cached input for specified day | `input 1` |
+| Command              | Description                                          | Example     |
+|:---------------------|:-----------------------------------------------------|:------------|
+| `year`               | Displays the currently active year                   | `year`      |
+| `year <YYYY>`        | Changes the active year                              | `year 2026` |
+| `input <day>`        | Fetches or loads cached input for specified day      | `input 1`   |
 | `solve <day> [part]` | Solves the problem for day (Part 1, Part 2, or both) | `solve 1 2` |
-| `help` | Displays the help menu | `help` |
-| `exit` | Exits the application | `exit` |
+| `help`               | Displays the help menu                               | `help`      |
+| `exit`               | Exits the application                                | `exit`      |
 
 ---
 
