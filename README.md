@@ -26,7 +26,7 @@ A Kotlin runner for [Advent of Code](https://adventofcode.com/) puzzles with an 
 | 09  | [Peaceful Parlor](https://adventofcode.com/2026/day/9)        |   ⭐   |   ⭐   | [Day09.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day09.kt) |  `~50ms`  |
 | 10  | [Icy Expanse](https://adventofcode.com/2026/day/10)           |   ⭐   |   ⭐   | [Day10.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day10.kt) | `~1500ms` |
 | 11  | [Sprawling Warehouse](https://adventofcode.com/2026/day/11)   |   ⭐   |   ⭐   | [Day11.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day11.kt) | `~100ms`  |
-| 12  | [Unfathomable Workshop](https://adventofcode.com/2026/day/12) |   ⭐   |   ⏳   | [Day12.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day12.kt) |  `~50ms`   |
+| 12  | [Unfathomable Workshop](https://adventofcode.com/2026/day/12) |   ⭐   |   ⭐   | [Day12.kt](src/main/kotlin/com/pancoku/adventofcode/year2026/Day12.kt) |  `~50ms`   |
 ---
 
 ## ✨ Features
